@@ -123,7 +123,7 @@ needed, and ensure the repository is not already initialized.
 git init
 git branch -M main
 git config user.name "Sameer Ali"
-git config user.email "sameer7860@gmail.com"
+git config user.email "YOUR_EMAIL@example.com"
 git add .
 git commit -m "Add HackerRank algorithm portfolio solutions"
 ```
