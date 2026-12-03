@@ -81,7 +81,7 @@ write O(N) when `N` means the total number of stored elements.
 ## HackerRank profile and evidence
 
 - Public HackerRank profile: **[ADD YOUR PUBLIC PROFILE URL]**
-- GitHub repository: **[ADD YOUR GITHUB REPOSITORY URL]**
+- GitHub repository: **[https://github.com/Sameer-7225/hackerrank.git]**
 - Accepted submissions: add genuine screenshots under
   [`screenshots/accepted-submissions/`](screenshots/accepted-submissions/).
 - 3-Star badge: add a genuine screenshot under
@@ -123,7 +123,7 @@ needed, and ensure the repository is not already initialized.
 git init
 git branch -M main
 git config user.name "Sameer Ali"
-git config user.email "YOUR_EMAIL@example.com"
+git config user.email "sameer7860@gmail.com"
 git add .
 git commit -m "Add HackerRank algorithm portfolio solutions"
 ```
